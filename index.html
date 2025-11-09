@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dash Board</title>
+    <style>
+      body {
+        background-color: black;
+      }
+      div {
+        background-color: palevioletred;
+        margin-left: 10%;
+        margin-right: 10%;
+        border: 10px solid rgb(207, 207, 230);
+        border-radius: 40px;
+        margin-top: 50px;
+      }
+
+      h1 {
+        font-weight: bold;
+        font-style: italic;
+        font-size: 40px;
+      }
+      #mode {
+        margin-left: 500px;
+        padding: 20px;
+        background-color: black;
+        color: white;
+        border-radius: 10px;
+        border-color: white;
+      }
+
+      p {
+        font-size: 25px;
+        margin-left: 100px;
+        color: white;
+      }
+
+      input {
+        margin-left: 30px;
+        border-color: palevioletred;
+        margin-left: 400px;
+      }
+
+      #grow {
+        margin-left: 500px;
+        margin-bottom: 50px;
+        padding: 8px 15px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s;
+      }
+      #shrink {
+        margin-left: 500px;
+        margin-bottom: 50px;
+        padding: 8px 15px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s;
+      }
+
+      
+      #box {
+        width: 150px;
+        height: 150px;
+        padding: 3px;
+        margin: 20px auto;
+        border: 3px solid black;
+        background-color: white;
+      }
+
+      #agent {
+        padding: 10px;
+        margin-left: 480px;
+      }
+
+      #hidden {
+        color: rgb(194, 187, 190);
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="all">
+      <h1 style="text-align: center" id="heading">Welcome tomy personal mood dashboard</h1>
+
+      <button id="mode">Day/Night</button>
+
+      <p>
+        Welcome to this wonderful website. Hope you get satisfied here. <br />
+        Moving on can we get you name below to begin!!
+      </p>
+
+      <input type="text" id="input" placeholder="Your name ..." />
+      <p id="paragraph">Hello! Friend</p>
+
+      <p>Use the buttons below to resize the box</p>
+      <div id="box"></div>
+      
+       <button id="grow">Grow</button>
+      <button id="shrink">Shrink</button>
+
+      
+      
+      <button id="agent">Show secret</button>
+      <p id="hidden">
+        Success is not finial, failure is not fatal. It is te courage to
+        continue that counts. Your work is going to fill a big part of your life
+        and the only way to be truly satisfied is to do what you beleive is
+        great work
+      </p>
+
+      <!-- .innerHTML returns or sets the HTML content inside an element, it includes
+      HTML tags and renders them WHILE .innerText returns or sets the visible
+      text inside an element, it ignores HTML tags only show text -->
+
+
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
