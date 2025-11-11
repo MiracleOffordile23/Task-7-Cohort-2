@@ -3,13 +3,21 @@ let paragraph = document.getElementById("paragraph");
 
 input.addEventListener("input", function () {
   let name = input.value;
+   
+
 
   if (name === "") {
     paragraph.innerText = "Hello! Guest";
+    
+    
   } else {
-    paragraph.innerText = "Hello " + name + "!";
+    paragraph.innerText = " Hello " + name + "!";
+    paragraph.style.color = "green"
+    paragraph.style.fontWeight = "bold"
   }
 });
+
+
 
 let grow = document.getElementById("grow");
 let shrink = document.getElementById("shrink");
@@ -55,7 +63,6 @@ let isNight = false;
 mode.addEventListener("click", function () {
   if (!isNight) {
     document.body.style.backgroundColor ="black";
-    // document.body.style.color = "white";
     heading.style.color = "white";
     paragraph.style.color = "pink";
     hidden.style.color = "white";
@@ -70,8 +77,6 @@ mode.addEventListener("click", function () {
   
   } else {
     document.body.style.backgroundColor = "white"; 
-    // document.body.style.color ="black"
-    // mode.style.backgroundColor = "black";
     heading.style.color = "black";
     paragraph.style.color = "black";
     hidden.style.color = "black";
